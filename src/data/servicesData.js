@@ -75,7 +75,7 @@ export const servicesData = [
     // DEPILACIÓN (GABY)
     {
       name: "Depilación Axilas",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "5.990",
       price: "7.000",
@@ -85,7 +85,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Rebaje Bikini",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "10.000",
@@ -95,7 +95,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Cuello",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "2.990",
       price: "4.000",
@@ -105,7 +105,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Abdomen",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "7.990",
       price: "10.000",
@@ -115,7 +115,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Abdomen Bajo",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "5.990",
       price: "8.000",
@@ -125,7 +125,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Bozo",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "2.990",
       price: "3.500",
@@ -135,7 +135,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Brazos",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "13.990",
       price: "16.000",
@@ -145,7 +145,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Espalda Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "20.000",
@@ -155,7 +155,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Espalda Alta",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "10.000",
@@ -165,7 +165,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Espalda Baja",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "6.000",
@@ -175,7 +175,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Glúteos",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "5.990",
       price: "8.000",
@@ -185,7 +185,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Hombros",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "5.990",
       price: "8.000",
@@ -195,7 +195,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Medias Piernas",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "6.990",
       price: "10.000",
@@ -205,7 +205,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Mentón",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "2.990",
       price: "3.000",
@@ -215,7 +215,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Patillas",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "2.990",
       price: "3.000",
@@ -225,7 +225,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Piernas Completas",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "20.000",
@@ -235,7 +235,7 @@ export const servicesData = [
     },
     {
       name: "Depilación de Rostro Completo",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "10.990",
       price: "14.000",
@@ -245,7 +245,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Entreceja",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "1.000",
       price: "2.000",
@@ -255,7 +255,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Medios Brazos",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "5.990",
       price: "8.000",
@@ -265,7 +265,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Rebaje Completo",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "16.990",
       price: "20.000",
@@ -275,7 +275,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Rebaje Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "16.990",
       price: "25.000",
@@ -285,7 +285,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Rebaje Largo",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "12.000",
@@ -295,7 +295,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Tapón de Nariz",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "1.990",
       price: "2.000",
@@ -305,7 +305,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Tapón de Orejas",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "1.990",
       price: "2.000",
@@ -315,7 +315,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Tira Interglútea",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "1.990",
       price: "5.000",
@@ -325,7 +325,7 @@ export const servicesData = [
     },
     {
       name: "Perfilado de Cejas",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "6.990",
       price: "7.000",
@@ -335,7 +335,7 @@ export const servicesData = [
     },
     {
       name: "Rebaje largo + cola",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "12.990",
       price: "15.000",
@@ -705,7 +705,7 @@ export const servicesData = [
     // --- ALISADOS ---
     {
       name: "Alisado Profesional (Corto o poco cabello)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "65.000",
@@ -715,7 +715,7 @@ export const servicesData = [
     },
     {
       name: "Alisado Profesional (Medio - hasta el sostén)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "85.000",
@@ -725,7 +725,7 @@ export const servicesData = [
     },
     {
       name: "Alisado Profesional (Largo)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "95.000",
@@ -735,7 +735,7 @@ export const servicesData = [
     },
     {
       name: "Alisado Profesional (Extra largo o con volumen)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "100.000",
@@ -809,7 +809,7 @@ export const servicesData = [
     // --- BAÑOS DE COLOR ---
     {
       name: "Baño de Color (Corto)",
-      worker: "Valeria",
+      worker: "Valeria, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "36.000",
@@ -819,7 +819,7 @@ export const servicesData = [
     },
     {
       name: "Baño de Color (Medio)",
-      worker: "Valeria",
+      worker: "Valeria, Viviana",
       cat: "Peluquería",
       old: "40.990",
       price: "48.000",
@@ -829,7 +829,7 @@ export const servicesData = [
     },
     {
       name: "Baño de Color (Largo)",
-      worker: "Valeria",
+      worker: "Valeria, Viviana",
       cat: "Peluquería",
       old: "45.990",
       price: "55.000",
@@ -839,7 +839,7 @@ export const servicesData = [
     },
     {
       name: "Baño de Color (Extra largo)",
-      worker: "Valeria",
+      worker: "Valeria, Viviana",
       cat: "Peluquería",
       old: "50.990",
       price: "62.000",
@@ -851,7 +851,7 @@ export const servicesData = [
     // --- BOTOX CAPILAR ---
     {
       name: "Botox Capilar (Corto)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "55.000",
@@ -861,7 +861,7 @@ export const servicesData = [
     },
     {
       name: "Botox Capilar (Medio)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "65.000",
@@ -871,7 +871,7 @@ export const servicesData = [
     },
     {
       name: "Botox Capilar (Largo)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "75.000",
@@ -881,7 +881,7 @@ export const servicesData = [
     },
     {
       name: "Botox Capilar (Extra largo)",
-      worker: "Valeria",
+      worker: "Valeria, Allison, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "80.000",
@@ -1058,7 +1058,7 @@ export const servicesData = [
     },
     {
       name: "Crecimiento (Retoque)",
-      worker: "Valeria",
+      worker: "Valeria, Viviana",
       cat: "Peluquería",
       old: "---",
       price: "38.000",
@@ -1276,7 +1276,7 @@ export const servicesData = [
     // TRATAMIENTOS CAPILARES (VIVY, VALERIA)
     {
       name: "Detox de Cuero Cabelludo",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "15.000",
@@ -1286,7 +1286,7 @@ export const servicesData = [
     },
     {
       name: "Detox de Cuero Cabelludo + Alta Frecuencia",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "22.000",
@@ -1296,7 +1296,7 @@ export const servicesData = [
     },
     {
       name: "Tratamiento Nutritivo",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "8.990",
       price: "10.000",
@@ -1306,7 +1306,7 @@ export const servicesData = [
     },
     {
       name: "Lavado + Secado",
-      worker: "Viviana, Valeria, Katalina",
+      worker: "Viviana, Valeria, Katalina, Allison",
       cat: "Tratamiento Capilar",
       old: "13.990",
       price: "14.000",
@@ -1316,7 +1316,7 @@ export const servicesData = [
     },
     {
       name: "Tratamiento TIGI (Bed Head)",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "23.000",
@@ -1326,7 +1326,7 @@ export const servicesData = [
     },
     {
       name: "Tratamiento Sebastian Professional",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "28.000",
@@ -1336,7 +1336,7 @@ export const servicesData = [
     },
     {
       name: "Tratamiento Green Soho",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "28.000",
@@ -1346,7 +1346,7 @@ export const servicesData = [
     },
     {
       name: "Tratamiento SOW (Premium)",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "35.990",
       price: "36.000",
@@ -1356,7 +1356,7 @@ export const servicesData = [
     },
     {
       name: "Tratamiento Wella",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "25.990",
       price: "28.000",
@@ -1366,7 +1366,7 @@ export const servicesData = [
     },
     {
       name: "Ampolla de Rescate Inmediato",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "16.000",
@@ -1377,7 +1377,7 @@ export const servicesData = [
 
     {
       name: "Depilación Piernas Completas Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "25.000",
@@ -1387,7 +1387,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Medias Piernas Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "10.000",
@@ -1397,7 +1397,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Pecho Completo Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "11.000",
@@ -1407,7 +1407,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Rostro Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "19.000",
@@ -1417,7 +1417,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Orejas Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "3.000",
@@ -1427,7 +1427,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Abdomen Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "9.000",
@@ -1437,7 +1437,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Abdomen Bajo Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "7.000",
@@ -1447,7 +1447,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Axilas Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "10.000",
@@ -1457,7 +1457,7 @@ export const servicesData = [
     },
     {
       name: "Depilación Espalda Baja Hombre",
-      worker: "Gaby",
+      worker: "Gaby, Katalina",
       cat: "Depilación",
       old: "---",
       price: "7.000",
@@ -1527,7 +1527,7 @@ export const servicesData = [
     },
     {
       name: "Lavado Nutritivo + Brushing",
-      worker: "Viviana, Valeria, Katalina",
+      worker: "Viviana, Valeria, Katalina, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "20.000",
@@ -1537,7 +1537,7 @@ export const servicesData = [
     },
     {
       name: "Tratamiento Capilar Pro You",
-      worker: "Viviana, Valeria",
+      worker: "Viviana, Valeria, Allison",
       cat: "Tratamiento Capilar",
       old: "---",
       price: "24.000",

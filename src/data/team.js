@@ -5,7 +5,7 @@ export const team = [
   {
     name: 'Viviana',
     role: 'Cabello, Faciales & Bienestar',
-    specialties: ['Cortes', 'Tratamientos Capilares', 'Limpiezas Faciales', 'Masajes'],
+    specialties: ['Cortes', 'Alisados & Botox', 'Baño de Color', 'Tratamientos Capilares', 'Limpiezas Faciales', 'Masajes'],
     tone: '#211a17',
     photo: 'retrato-viviana',
   },
@@ -25,15 +25,15 @@ export const team = [
   },
   {
     name: 'Katalina',
-    role: 'Manicure, Pedicure & Cabello',
-    specialties: ['Esmaltado Permanente', 'Nail Art', 'Pedicure', 'Lavado & Brushing'],
+    role: 'Manicure, Pedicure & Depilación',
+    specialties: ['Esmaltado Permanente', 'Nail Art', 'Pedicure', 'Depilación', 'Lavado & Brushing'],
     tone: '#a65d45',
     photo: 'retrato-katalina',
   },
   {
     name: 'Allison',
-    role: 'Make-up & Peinados',
-    specialties: ['Maquillaje Social', 'Peinados para Eventos'],
+    role: 'Make-up, Peinados & Tratamientos Capilares',
+    specialties: ['Maquillaje Social', 'Peinados para Eventos', 'Tratamientos Capilares', 'Alisados & Botox'],
     tone: '#4f443d',
     photo: 'retrato-allison',
   },

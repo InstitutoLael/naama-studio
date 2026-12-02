@@ -21,7 +21,7 @@ const GiftCardsPage = () => {
   const falta = [!para.trim() && 'para quién', !de.trim() && 'de quién', monto < MINIMO && `mínimo ${pesos(MINIMO)}`].filter(Boolean);
   const texto = `Hola 🤍 Quiero regalar una gift card de ${pesos(monto)} (diseño ${DISENOS[diseno].nombre}) para ${para.trim()}, de ${de.trim()}.${mensaje.trim() ? ` El mensaje: «${mensaje.trim()}».` : ''}`;
 
-  const tarjeta = { diseno, monto, para: para.trim() || 'Camila', de: de.trim() || 'Diego' };
+  const tarjeta = { diseno, monto, para: para.trim() || 'Antonia', de: de.trim() || 'Diego' };
 
   return (
     <div className="regala pagina">
@@ -61,7 +61,7 @@ const GiftCardsPage = () => {
           <div className="regala-dos">
             <div className="field">
               <label htmlFor="gc-para">Para</label>
-              <input id="gc-para" className="campo" placeholder="Camila" value={para} onChange={(e) => setPara(e.target.value)} maxLength={30} />
+              <input id="gc-para" className="campo" placeholder="Antonia" value={para} onChange={(e) => setPara(e.target.value)} maxLength={30} />
             </div>
             <div className="field">
               <label htmlFor="gc-de">De</label>
@@ -75,7 +75,7 @@ const GiftCardsPage = () => {
 
           <div className="asi-llega">
             <div className="asi-llega__cabeza"><span>Así le llega</span><span>por WhatsApp o correo</span></div>
-            <strong>{para.trim() || 'Camila'}, te regalaron un momento para ti.</strong>
+            <strong>{para.trim() || 'Antonia'}, te regalaron un momento para ti.</strong>
             {mensaje.trim() && (
               <blockquote className="tarjeta">
                 <p className="nota">“{mensaje.trim()}”</p>

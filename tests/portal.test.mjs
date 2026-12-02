@@ -1059,13 +1059,13 @@ test('reserva desde la web: queda «pedida» en la agenda y no deja tomar la mis
   if (d.getUTCDay() === 0) d = new Date(d.getTime() + 86400000);
   const fecha = d.toISOString().slice(0, 10);
   const web = cliente('7.7.7.7');
-  const r = await web.post('publico/reserva', { fecha, hora: '15:30', servicio: 'Esmaltado permanente', minutos: 60, nombre: 'Camila', persona: 'Gaby' });
+  const r = await web.post('publico/reserva', { fecha, hora: '15:30', servicio: 'Esmaltado permanente', minutos: 60, nombre: 'Antonia', persona: 'Gaby' });
   assert.equal(r.status, 201);
   assert.equal(r.data.con, 'Gaby');
   const otra = await cliente('8.8.8.8').post('publico/reserva', { fecha, hora: '15:30', servicio: 'Esmaltado permanente', nombre: 'Otra', persona: '', candidatas: ['Gaby'] });
   assert.equal(otra.status, 409);
   const ag = await admin.pedir(`agenda?fecha=${fecha}`);
-  const cita = ag.data.citas.find((c) => c.clienta === 'Camila');
+  const cita = ag.data.citas.find((c) => c.clienta === 'Antonia');
   assert.equal(cita.estado, 'pedida');
   assert.equal(cita.por, 'Web');
   // Horas que no existen o días pasados no se aceptan
@@ -1102,11 +1102,11 @@ test('reserva web: si eligió especialista, queda con ella aunque mande la lista
 test('correos por Google: la gift card y la bienvenida salen por el script, que solo recibe un código', async () => {
   const admin = await configurar();
   const PNG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==';
-  const g = await admin.post('giftcards', { para: 'Camila <b>', monto: '30.000', medio: 'Efectivo' });
+  const g = await admin.post('giftcards', { para: 'Antonia <b>', monto: '30.000', medio: 'Efectivo' });
   assert.equal(g.status, 201);
 
   // Sin conectar: queda guardado.
-  let r = await admin.post(`giftcards/${g.data.giftcard.id}/correo`, { email: 'camila@correo.cl', png: PNG });
+  let r = await admin.post(`giftcards/${g.data.giftcard.id}/correo`, { email: 'antonia@correo.cl', png: PNG });
   assert.equal(r.data.estado, 'pendiente');
   assert.equal((await admin.post(`giftcards/${g.data.giftcard.id}/correo`, { email: 'malo', png: PNG })).status, 400);
   assert.equal((await admin.post(`giftcards/${g.data.giftcard.id}/correo`, { email: 'a@b.cl', png: 'data:text/html,hola' })).status, 400);
@@ -1125,8 +1125,8 @@ test('correos por Google: la gift card y la bienvenida salen por el script, que 
   assert.equal((await admin.post('correos/conectar', { url: 'https://evil.example/exec' })).status, 400);
   r = await admin.post('correos/conectar', { url: 'https://script.google.com/macros/s/AKfycbx_abcdefghijklmnopqrstuvwxyz/exec' });
   assert.equal(r.data.enviados, 1, 'el que esperaba sale al conectar');
-  assert.equal(llegados[0].para, 'camila@correo.cl');
-  assert.match(llegados[0].html, /Camila &lt;b&gt;/, 'los datos van escapados');
+  assert.equal(llegados[0].para, 'antonia@correo.cl');
+  assert.match(llegados[0].html, /Antonia &lt;b&gt;/, 'los datos van escapados');
   assert.match(llegados[0].html, /cid:tarjeta/);
   assert.match(llegados[0].html, new RegExp(g.data.giftcard.codigo));
   assert.ok(llegados[0].imagen.startsWith('iVBOR'));
