@@ -42,7 +42,7 @@ export const emparejar = (indice, nombre) => {
   const contienen = indice.filter((c) => palabras.every((p) => c.palabras.includes(p)));
   if (contienen.length === 1) return { id: contienen[0].id };
   if (contienen.length > 1) return { candidatas: contienen };
-  // «Naty» ~ «Nataly», «Cami» ~ «Camila»: mismo comienzo (mín. 3 letras) en el nombre de pila.
+  // «Naty» ~ «Nataly», «Fran» ~ «Francisca»: mismo comienzo (mín. 3 letras) en el nombre de pila.
   const parecidas = indice.filter((c) => c.palabras[0] && palabras[0].length >= 3 && (c.palabras[0].startsWith(palabras[0]) || palabras[0].startsWith(c.palabras[0])));
   return { candidatas: parecidas };
 };

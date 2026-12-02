@@ -442,7 +442,7 @@ const BookingFlow = () => {
 
           <div className="field">
             <label htmlFor="nombre">Tu nombre</label>
-            <input id="nombre" className="campo" placeholder="Ej.: Camila" value={nombre} onChange={(e) => setNombre(e.target.value)} autoComplete="given-name" />
+            <input id="nombre" className="campo" placeholder="Ej.: Antonia" value={nombre} onChange={(e) => setNombre(e.target.value)} autoComplete="given-name" />
           </div>
 
           {falta ? (
