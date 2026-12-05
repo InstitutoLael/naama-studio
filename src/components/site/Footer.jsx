@@ -5,6 +5,7 @@ import Photo from '../common/Photo';
 import { InstagramIcon, PinIcon, WhatsAppIcon } from '../common/Icons';
 import { SITE, whatsappUrl } from '../../data/site';
 import { mundos } from '../../data/categories';
+import HechoConMoed from '../common/HechoConMoed';
 
 const ESTUDIO = [
   { to: '/equipo', label: 'Equipo' },
@@ -77,6 +78,7 @@ const Footer = () => (
       <div className="pie__fachada-top container">
         <span>© {new Date().getFullYear()} Naamá Studio</span>
         <span>Belleza · Bienestar · Armonía</span>
+        <HechoConMoed />
       </div>
       <p className="pie__pausa" aria-hidden="true">
         <span className="firma firma--blanca">te espera</span>

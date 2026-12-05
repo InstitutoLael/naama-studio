@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from '../components/common/Icons';
 import Logo from '../components/common/Logo';
+import HechoConMoed from '../components/common/HechoConMoed';
 import { post } from './api';
 
 /* Pantallas sin sesión: entrar, configurar la primera cuenta y crear la clave personal. */
@@ -30,6 +31,7 @@ const Marco = ({ eyebrow, titulo, bajada, children, pie, interno = false }) => (
       {children}
     </div>
     {pie}
+    {!interno && <HechoConMoed className="acceso__moed" />}
   </section>
 );
 

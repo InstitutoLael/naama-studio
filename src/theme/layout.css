@@ -130,7 +130,7 @@ main { display: block; min-height: 60vh; }
 .pie__fachada { position: relative; height: clamp(300px, 46vw, 560px); overflow: hidden; color: var(--blanco); }
 .pie__fachada .photo { position: absolute; inset: 0; }
 .pie__fachada-velo { position: absolute; inset: 0; background: linear-gradient(to bottom, color-mix(in srgb, var(--tinta) 30%, transparent), transparent 30%, transparent 60%, color-mix(in srgb, var(--tinta) 40%, transparent)); }
-.pie__fachada-top { position: relative; display: flex; justify-content: space-between; gap: 12px; padding-top: 16px; font-size: var(--fs-mini); }
+.pie__fachada-top { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 12px; padding-top: 16px; font-size: var(--fs-mini); }
 .pie__pausa { position: absolute; left: 0; right: 0; bottom: -0.1em; text-align: center; line-height: 0.8; }
 .pie__pausa .gigante { display: block; font-size: clamp(5.4rem, 25vw, 22rem); }
 .pie__pausa .firma { display: block; font-size: clamp(1.5rem, 4.4vw, 3.6rem); margin-bottom: -0.1em; padding-left: 18%; text-align: left; }
@@ -262,3 +262,8 @@ main { display: block; min-height: 60vh; }
   html[data-foto-arriba='1'] .nav:not(.nav--scrolled) .nav__cta { --b-bg: var(--blanco); --b-fg: var(--tinta); --b-press: var(--arcilla); }
   html[data-foto-arriba='1'] .nav:not(.nav--scrolled) .nav__burger { border-color: var(--borde-claro); }
 }
+
+/* Firma de la plataforma (moed): chica, en el color del texto que la rodea */
+.hecho-con-moed { display: inline-flex; align-items: center; gap: 0.4em; font-size: var(--fs-mini, 0.75rem); letter-spacing: 0.02em; opacity: 0.75; white-space: nowrap; }
+.hecho-con-moed svg { height: 0.85em; width: auto; }
+.acceso__moed { display: flex; justify-content: center; margin-top: 24px; }
