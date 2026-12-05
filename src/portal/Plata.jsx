@@ -3,6 +3,9 @@ import { CalendarClock, Check, Pencil, Plus, Trash2, Wallet } from 'lucide-react
 import { api, post } from './api';
 import Hoja from './Hoja';
 import { pesos } from './insumosBase';
+import { NEGOCIO } from '../negocio';
+
+const DUENA = NEGOCIO.duena.nombre;
 
 // Gastos fijos sacados de GASTOS 2026 (montos de los últimos meses): se cargan con un toque y se editan.
 const FIJOS_SUGERIDOS = [
@@ -77,7 +80,7 @@ const Plata = () => {
   return (
     <div className="panel plata">
       <header className="panel__cabeza plata__cabeza">
-        <span className="eyebrow">Solo Administración y Vivy</span>
+        <span className="eyebrow">Solo Administración y {DUENA}</span>
         <h1 className="panel__titulo">
           La <em>plata</em>
         </h1>
@@ -237,7 +240,7 @@ const Plata = () => {
           <section>
             <h2 className="seccion__titulo">Inyecciones · se repone lo que cuestan</h2>
             <p className="muted">
-              Por reponer: <strong>{pesos(d.inyResumen.porReponer)}</strong> · Diferencia para Vivy este mes: <strong>{pesos(d.inyResumen.paraVivy)}</strong>
+              Por reponer: <strong>{pesos(d.inyResumen.porReponer)}</strong> · Diferencia para {DUENA} este mes: <strong>{pesos(d.inyResumen.paraVivy)}</strong>
               {d.inyResumen.cobradas ? ` (${d.inyResumen.cobradas} cobradas)` : ''}
             </p>
             {d.inyecciones.length > 0 && (
@@ -251,7 +254,7 @@ const Plata = () => {
                       </small>
                       {i.cobros.map((c) => (
                         <small key={c.id}>
-                          ✓ {c.clienta || 'Clienta'} pagó {pesos(c.cobrado)} → para Vivy {pesos(c.diferencia)}
+                          ✓ {c.clienta || 'Clienta'} pagó {pesos(c.cobrado)} → para {DUENA} {pesos(c.diferencia)}
                         </small>
                       ))}
                     </span>
@@ -419,14 +422,14 @@ const Plata = () => {
       )}
       {hoja?.tipo === 'iny-cobro' && (
         <Hoja titulo="Cobré una inyección" onCerrar={() => setHoja(null)}>
-          <p className="muted">Cada una costó {pesos(hoja.i.unidad)}. A Vivy se le anota solo la diferencia.</p>
+          <p className="muted">Cada una costó {pesos(hoja.i.unidad)}. A {DUENA} se le anota solo la diferencia.</p>
           <form
             className="hoja__form"
             onSubmit={(e) => {
               e.preventDefault();
               const f = new FormData(e.currentTarget);
               const cobrado = Number(String(f.get('cobrado')).replace(/\D/g, ''));
-              accion(`plata/inyecciones/${hoja.i.id}`, { cobrado, clienta: f.get('clienta') }, `Anotado. Para Vivy: ${pesos(cobrado - hoja.i.unidad)}.`);
+              accion(`plata/inyecciones/${hoja.i.id}`, { cobrado, clienta: f.get('clienta') }, `Anotado. Para ${DUENA}: ${pesos(cobrado - hoja.i.unidad)}.`);
             }}
           >
             <div className="field">

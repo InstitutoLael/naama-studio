@@ -138,7 +138,7 @@ const Anotar = ({ datos, fecha, onListo, onCerrar }) => {
                 autoComplete="off"
               />
               <div className="chips" role="radiogroup" aria-label="¿Quién lo hizo?">
-                {PROFESIONALES.filter((p) => !['MICHELLE - PODOLOGA', 'LEAH - MANICURISTA'].includes(p.id) || x.profesional === p.id).map((p) => (
+                {PROFESIONALES.filter((p) => p.activa !== false || x.profesional === p.id).map((p) => (
                   <button
                     key={p.id}
                     type="button"
