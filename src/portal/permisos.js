@@ -1,5 +1,6 @@
 // Roles y permisos del portal. Lo usan el servidor (portal-api/) y las pantallas (src/portal/).
 // Cada rol trae permisos de base; a cada persona se le pueden prender permisos extra.
+import { NEGOCIO, palabra } from '../negocio.js';
 
 export const PERMISOS = {
   cuentas: 'Crear y administrar cuentas',
@@ -50,11 +51,11 @@ export const puede = (cuenta, permiso) => Boolean(cuenta?.permisos?.includes(per
 export const puedeModulo = (cuenta, m) => !m.permiso || [].concat(m.permiso).some((p) => puede(cuenta, p));
 
 // Módulos del panel. `permiso: null` = lo tienen todas las cuentas.
-export const MODULOS = [
+const TODOS_LOS_MODULOS = [
   { id: 'agenda', grupo: 'dia', nombre: 'Agenda', bajada: 'Las horas de cada una', permiso: null, listo: true },
   { id: 'disponibilidad', grupo: 'dia', nombre: 'Mi disponibilidad', corto: 'Disponibilidad', bajada: 'Cuándo vienes y quién está', permiso: null, listo: true },
   { id: 'precios', grupo: 'plata', nombre: 'Precios', bajada: 'Cuánto sale cada servicio', permiso: null, listo: true },
-  { id: 'clientas', grupo: 'clientas', nombre: 'Clientas', bajada: 'Sube contactos y anota quién vino', permiso: null, listo: true },
+  { id: 'clientas', grupo: 'clientas', nombre: palabra('clientas'), bajada: 'Sube contactos y anota quién vino', permiso: null, listo: true },
   { id: 'insumos', grupo: 'insumos', nombre: 'Insumos', bajada: 'Anota lo que usaste y mira lo que queda', permiso: null, listo: true },
   { id: 'compras', grupo: 'insumos', nombre: 'Lista de compras', bajada: 'Pide lo que falta', permiso: null, listo: true },
   { id: 'mi-mes', grupo: 'dia', nombre: 'Mi mes', bajada: 'Anota lo que hiciste este mes', permiso: null, listo: true },
@@ -71,10 +72,13 @@ export const MODULOS = [
   { id: 'cuentas', grupo: 'equipo', nombre: 'Cuentas', corto: 'Equipo', bajada: 'Quién entra y qué ve', permiso: 'cuentas', listo: true },
 ];
 
+/** Módulos que usa este negocio (los apagados en src/negocio.js no aparecen en ningún lado). */
+export const MODULOS = TODOS_LOS_MODULOS.filter((m) => !NEGOCIO.modulosApagados.includes(m.id));
+
 // Grupos del inicio, la hoja «Más» y la barra lateral (en este orden).
 export const GRUPOS = [
   { id: 'dia', nombre: 'Día a día' },
-  { id: 'clientas', nombre: 'Clientas' },
+  { id: 'clientas', nombre: palabra('clientas') },
   { id: 'insumos', nombre: 'Insumos' },
   { id: 'plata', nombre: 'Plata' },
   { id: 'equipo', nombre: 'Equipo' },

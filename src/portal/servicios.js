@@ -1,17 +1,9 @@
 // Catálogo para anotar servicios. Sale de la planilla «Planilla Ingreso-egreso 2026» (precios y % más usados en octubre).
 // Lo usan el servidor (portal-api/) y las pantallas (src/portal/). Los precios son sugerencias: siempre se pueden cambiar.
+import { NEGOCIO } from '../negocio.js';
 
-/** Profesionales tal como aparecen en la columna «Profesional» de la planilla. */
-export const PROFESIONALES = [
-  { id: 'VIVY - MASOTERAPEUTA', corto: 'Vivy', alias: ['vivy', 'viviana'], comision: 0.5 },
-  { id: 'GABY - MANICURISTA', corto: 'Gaby', alias: ['gaby', 'gabriela'], comision: 0.5 },
-  { id: 'VALERIA - ESTILISTA', corto: 'Valeria', alias: ['valeria', 'vale'], comision: 0.4 },
-  { id: 'KATA - MANICURISTA', corto: 'Kata', alias: ['kata', 'katalina', 'catalina'], comision: 0.4 },
-  { id: 'ALLISON - MAQUILLAJE', corto: 'Allison', alias: ['allison', 'ali'], comision: 0.6 },
-  { id: 'MICHELLE - PODOLOGA', corto: 'Michelle', alias: ['michelle'], comision: 0.5 },
-  { id: 'LEAH - MANICURISTA', corto: 'Leah', alias: ['leah'], comision: 0.5 },
-  { id: 'SALÓN', corto: 'Salón (producto)', alias: [], comision: 0 },
-];
+/** Profesionales tal como aparecen en la columna «Profesional» de la planilla (vienen de la configuración del negocio). */
+export const PROFESIONALES = NEGOCIO.equipo;
 
 export const MEDIOS_PAGO = ['Mercado Pago', 'Transferencia', 'Efectivo'];
 export const COMISIONES = [0, 0.4, 0.5, 0.6, 1];
